@@ -1,0 +1,31 @@
+{
+  "name": "dot-mcp-bridge",
+  "version": "0.1.0",
+  "description": "Connect a single-user Node.js plugin to ChatGPT Dot using MCP Events and a scoped reply tool.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Seraph-Li/Dot-MCP-Bridge.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.mts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "types": "./src/index.d.mts",
+  "files": [
+    "src/",
+    "examples/",
+    "docs/",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/chat.mjs"
+  }
+}

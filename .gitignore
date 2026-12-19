@@ -1,0 +1,16 @@
+node_modules/
+coverage/
+*.log
+.env
+.env.*
+*.vault
+*.lock.tmp
+.bridge.lock
+*.key
+*.pem
+*.dpapi
+*.tmp
+*.tgz
+.dot-bridge/
+.DS_Store
+Thumbs.db
